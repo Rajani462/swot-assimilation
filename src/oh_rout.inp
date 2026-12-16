@@ -1,0 +1,29 @@
+# INPUT FILE FOR THE OHIO BASIN.   
+# NAME OF FLOW DIRECTION FILE   
+/project/pi_kandread_umass_edu/swot-assimilation/input/params/baseline/ohio.flow.asc 
+# NAME OF VELOCITY FILE   
+.false.   
+1.5   
+# NAME OF DIFF FILE   
+.false.   
+800   
+# NAME OF XMASK FILE   
+.true.   
+/project/pi_kandread_umass_edu/swot-assimilation/input/params/baseline/ohio.xmask.asc
+# NAME OF FRACTION FILE   
+.true.   
+/project/pi_kandread_umass_edu/swot-assimilation/input/params/baseline/ohio.fract.asc
+# NAME OF STATION FILE   
+/project/pi_kandread_umass_edu/swot-assimilation/input/params/baseline/snap.stations
+# PATH OF INPUT FILES AND PRECISION   
+/project/pi_kandread_umass_edu/swot-assimilation/output/baseline/vic/fluxes_
+5   
+# PATH OF OUTPUT FILES   
+/project/pi_kandread_umass_edu/swot-assimilation/output/baseline/rout/
+# YEAR AND MONTH OF VIC OUTPUT TO ROUTE & ROUTED OUTPUT TO WRITE
+2022 1 2024 12
+2022 1 2024 12
+# NAME OF UNIT HYDROGRAPH FILE   
+/project/pi_kandread_umass_edu/swot-assimilation/input/params/baseline/oh.uh_all   
+
+

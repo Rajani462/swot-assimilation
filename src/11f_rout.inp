@@ -1,0 +1,29 @@
+# INPUT FILE FOR THE OHIO BASIN.   
+# NAME OF FLOW DIRECTION FILE   
+/home/rpradhan_umass_edu/VIC_Routing/ohio_vic_rout_input/ohio.flow.asc 
+# NAME OF VELOCITY FILE   
+.false.   
+1.5   
+# NAME OF DIFF FILE   
+.false.   
+800   
+# NAME OF XMASK FILE   
+.true.   
+/home/rpradhan_umass_edu/VIC_Routing/ohio_vic_rout_input/ohio.xmask.asc
+# NAME OF FRACTION FILE   
+.true.   
+/home/rpradhan_umass_edu/VIC_Routing/ohio_vic_rout_input/ohio.fract.asc
+# NAME OF STATION FILE   
+/home/rpradhan_umass_edu/ens/snap.stations
+# PATH OF INPUT FILES AND PRECISION   
+/home/rpradhan_umass_edu/ondemand/SWOT_discharge/data/flux/fluxes_
+5   
+# PATH OF OUTPUT FILES   
+/home/rpradhan_umass_edu/ondemand/SWOT_discharge/data/disc/
+# YEAR AND MONTH OF VIC OUTPUT TO ROUTE & ROUTED OUTPUT TO WRITE
+2023 10 2024 09
+2023 10 2024 09
+# NAME OF UNIT HYDROGRAPH FILE   
+/home/rpradhan_umass_edu/VIC_Routing/ohio_vic_rout_input/oh.uh_all   
+
+
