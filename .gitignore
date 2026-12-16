@@ -1,0 +1,54 @@
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS
+.DS_Store
+
+# Research data and generated outputs
+/data/
+/fig/
+/output/
+
+# renv: retain lockfile and configuration, exclude local libraries
+/renv/library/
+/renv/staging/
+/renv/cellar/
+
+# Manuscript PDFs
+swot_assimilation_mainrev_1.pdf
+swot_assimilation_ohio.pdf
+
+# Temporary files
+*.log
+*.tmp
+
+# Credentials
+.env
+.Renviron
+/src/temp/
+/src/scripts/archieve/
+/src/scripts/temp/
+/src/trials/
+
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# RStudio and VS Code local settings
+.vscode/
+
+# Model execution logs
+*.out
+*.log
+vic_routing_log.txt
+
+# Temporary model outputs
+/src/temp/
+
+# Temporary and archive working folders
+temp/
+archieve/
