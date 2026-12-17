@@ -1,3 +1,5 @@
+# Generate Fig. 6 for the manuscript
+
 library(data.table)
 library(dplyr)
 library(ggplot2)
@@ -206,7 +208,7 @@ p <- ggplot() +
 print(p)
 
 # Save the 6-panel summary figure
-ggsave("./fig/supp_14c_2col_timeseries_performance_grid.png", plot = p, width = 10.8, height = 8.5, dpi = 300)
+ggsave("./fig/14c_2col_timeseries_performance_grid.png", plot = p, width = 10.8, height = 8.5, dpi = 300)
 
 
 ########################################################
