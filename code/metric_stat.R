@@ -6,28 +6,11 @@
 
 library(data.table)
 library(hydroGOF)
+source('src/main.R')
 
 # -------------------------------------------------------------------------
-# 1. Helper Functions
+# 1. Helper Function
 # -------------------------------------------------------------------------
-
-# Notebook-compatible KGE function (using relative variability / gamma component)
-notebook_kge <- function(sim, obs) {
-  valid <- !is.na(sim) & !is.na(obs)
-  if (sum(valid) < 3) return(NA)
-  
-  s <- sim[valid]
-  o <- obs[valid]
-  
-  if (mean(o) == 0 || sd(o) == 0 || sd(s) == 0) return(NA)
-  
-  r <- cor(s, o)
-  beta <- mean(s) / mean(o)
-  gamma <- (sd(s) / mean(s)) / (sd(o) / mean(o))
-  
-  kge_val <- 1.0 - sqrt((r - 1.0)^2 + (beta - 1.0)^2 + (gamma - 1.0)^2)
-  return(kge_val)
-}
 
 # Function to compute all metrics for one model
 compute_metrics <- function(obs, sim) {
@@ -170,7 +153,7 @@ final_table <- final_table[match(row_order, Model)]
 # --------------------------------
 
 # -------------------------------------------------------------------------
-# 6. Save and Print
+# 6. Save 
 # -------------------------------------------------------------------------
 
 fwrite(final_table, "./output/manuscript_summary_metrics.csv")
@@ -222,7 +205,6 @@ round(median(decl_KGE_perfect$perfect_assim_KGE), 2)
 
 decl_NSE_perfect <- metrics[perfect_assim_NSE < open_loop_NSE]
 round(median(decl_NSE_perfect$perfect_assim_NSE), 2)
-
 
 
 ####################################################

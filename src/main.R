@@ -88,3 +88,32 @@ notebook_kge <- function(sim, obs) {
   kge_val <- 1.0 - sqrt((r - 1.0)^2 + (beta - 1.0)^2 + (gamma - 1.0)^2)
   return(kge_val)
 }
+
+# Python-consistent NSE function
+nse_py <- function(o, m) {
+  idx <- !is.na(o) & !is.na(m)
+  o <- o[idx]
+  m <- m[idx]
+  if (length(o) < 2) return(NA_real_)
+  
+  denom <- sum((o - mean(o))^2)
+  num <- sum((o - m)^2)
+  if (denom == 0) return(NA_real_)
+  
+  return(1 - num / denom)
+}
+
+# Python-consistent RMSE / relative RMSE function
+rmse_py <- function(o, m, relative = FALSE) {
+  idx <- !is.na(o) & !is.na(m)
+  o <- o[idx]
+  m <- m[idx]
+  if (length(o) < 2) return(NA_real_)
+  
+  if (relative) {
+    e <- sqrt(mean(((o - m) / mean(o))^2))
+  } else {
+    e <- sqrt(mean((o - m)^2))
+  }
+  return(e)
+}
